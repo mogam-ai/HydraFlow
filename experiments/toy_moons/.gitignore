@@ -1,0 +1,6 @@
+# Fetched by fetch_upstream.sh from Discrete-Guidance-Matching; partly CC BY-NC
+# 4.0 upstream, so not redistributed here. See the README's "License".
+/discrete_solver.py
+/model_toy.py
+/utils.py
+/UPSTREAM_LICENSE

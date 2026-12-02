@@ -1,0 +1,12 @@
+build/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+
+# Written into the source tree by the experiment scripts
+experiments/*/figs/
+experiments/*/models/
+experiments/*/logs/
+*.log

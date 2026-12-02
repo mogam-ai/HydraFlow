@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hydraflow"
+version = "0.1.0"
+description = "Public release code for the NeurIPS 2026 workshop paper: guidance-method comparison for discrete flow matching on 5'UTR sequence generation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+  "einops",
+  "flow_matching",
+  "joblib",
+  "matplotlib",
+  "numpy",
+  "pandas",
+  "rapidfuzz",
+  "scikit-learn",
+  "scipy",
+  "torch",
+  "tqdm",
+  "ViennaRNA",
+]
+
+# The HydraRNA encoder (src/hydraflow/hydraRNA/) additionally needs mamba-ssm,
+# causal-conv1d, flash-attn (+ fused_dense_lib), and fairseq -- all four are
+# CUDA/torch-build-specific or need a from-source build, so there is no
+# installable "encoder" extra here. See "HydraRNA encoder install" in
+# README.md for the exact, tested command sequence.
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
